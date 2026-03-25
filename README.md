@@ -6,7 +6,6 @@ To run this project, ensure your system meets the following requirements:
 - **Composer**: Latest version
 - **Database**: MySQL 5.7 or higher
 - **Web Server**: Apache/Nginx
-- **Node.js**: Version 14 or higher (for frontend assets)
 - **Laravel**: Version 10.x
 - **Razorpay API Key**: Required for payment integration
 
