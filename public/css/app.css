@@ -1,0 +1,26 @@
+/* Example precompiled CSS */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.alert {
+    margin-top: 20px;
+}
+
+.card.bg-light {
+    border: 1px solid #ddd;
+    opacity: 0.7;
+}
